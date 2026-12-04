@@ -1,0 +1,734 @@
+{
+  "categories": [
+    {
+      "id": "content_video",
+      "label": "CONTENT AND VIDEO CREATION CATEGORY",
+      "items": [
+        {
+          "title": "FFmpeg",
+          "tag": "C",
+          "tagClass": "",
+          "desc": "Video and audio conversion recording and streaming toolkit. Install a static build and run ffmpeg on a media file.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "LGPL 2.1",
+          "clone": "git clone https://github.com/FFmpeg/FFmpeg.git"
+        },
+        {
+          "title": "Blender",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "3D creation suite for animation rendering and video editing. Download a build or compile from source.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 2.0",
+          "clone": "git clone https://github.com/blender/blender.git"
+        },
+        {
+          "title": "Kdenlive",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "Video editing application built on MLT and Qt. Install from your package manager or build from source.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 2.0",
+          "clone": "git clone https://github.com/KDE/kdenlive.git"
+        },
+        {
+          "title": "Shotcut",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "Cross platform video editor with FFmpeg based processing. Download a release and open a project file.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 3.0",
+          "clone": "git clone https://github.com/mltframework/shotcut.git"
+        },
+        {
+          "title": "OpenShot",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "Video editor for desktop with timeline editing and effects. Install a release package and import media.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 3.0",
+          "clone": "git clone https://github.com/OpenShot/openshot-qt.git"
+        },
+        {
+          "title": "DaVinci Resolve",
+          "tag": "Other",
+          "tagClass": "",
+          "desc": "Professional editing color grading and audio post production app. Use the public release notes for supported setup.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "PROPRIETARY",
+          "clone": "git clone https://github.com/BlackmagicFilmworks/DaVinci-Resolve.git"
+        },
+        {
+          "title": "OBS Studio",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "Screen recording and live streaming software with scene compositing. Install a release build and add a capture source.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 2.0",
+          "clone": "git clone https://github.com/obsproject/obs-studio.git"
+        },
+        {
+          "title": "CapCut",
+          "tag": "Other",
+          "tagClass": "",
+          "desc": "Video editing app with templates and social exports. Use the official desktop or web release.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "PROPRIETARY",
+          "clone": "git clone https://github.com/CapCut-Team/CapCut.git"
+        },
+        {
+          "title": "AV1 Video Encoding",
+          "tag": "C",
+          "tagClass": "",
+          "desc": "Guides and tools around AV1 video encoding workflows. Clone the repo and follow its encoder setup notes.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/AV1Video/AV1Video.github.io.git"
+        },
+        {
+          "title": "Web Video Editor",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Browser based video editor template with timeline and preview. Install dependencies with npm and start the dev server.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/kasraamiri/video-editor.git"
+        },
+        {
+          "title": "Stable Diffusion",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Latent text to image diffusion model from CompVis. Follow the repo setup and obtain weights under its model license.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CUSTOM",
+          "clone": "git clone https://github.com/CompVis/stable-diffusion.git"
+        },
+        {
+          "title": "Whisper",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Speech recognition and transcription model from OpenAI. Install openai whisper with pip and run a transcription command.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/openai/whisper.git"
+        },
+        {
+          "title": "Animated Drawings",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Research code that animates drawings of human figures. Run the provided Docker image to animate your own drawing.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/facebookresearch/AnimatedDrawings.git"
+        },
+        {
+          "title": "ModelScope",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Model library for inference training and evaluation across vision speech and multimodal models. Install modelscope with pip.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/modelscope/modelscope.git"
+        },
+        {
+          "title": "StyleGAN3",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Official PyTorch implementation of alias free generative adversarial networks. Clone and generate images with a checkpoint.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "NVIDIA",
+          "clone": "git clone https://github.com/NVlabs/stylegan3.git"
+        },
+        {
+          "title": "PaddleGAN",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "GAN toolkit with motion transfer lip sync and image editing models. Install PaddlePaddle and run a documented tutorial.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/PaddlePaddle/PaddleGAN.git"
+        },
+        {
+          "title": "CogVideoX",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Text to video and image to video generation models from Zhipu AI. Install the diffusers package and load a CogVideoX checkpoint.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/zai-org/CogVideo.git"
+        },
+        {
+          "title": "Open Sora Plan",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Research project reproducing a large scale text to video model. Clone the repo and follow its training and inference guide.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/PKU-YuanGroup/Open-Sora-Plan.git"
+        },
+        {
+          "title": "MMDetection",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "PyTorch object detection toolbox supporting detection and segmentation tasks. Install mmdet and use a config to run inference.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/open-mmlab/mmdetection.git"
+        },
+        {
+          "title": "MAE",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "PyTorch implementation of masked autoencoders for visual representation learning. Clone and install timm to fine tune a checkpoint.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CC BY NC 4.0",
+          "clone": "git clone https://github.com/facebookresearch/mae.git"
+        }
+      ]
+    },
+    {
+      "id": "investigation",
+      "label": "INVESTIGATION CATEGORY",
+      "items": [
+        {
+          "title": "Maltego",
+          "tag": "Other",
+          "tagClass": "",
+          "desc": "OSINT and link analysis desktop app for public records and entity relationships. Use the community edition and investigate only lawful sources.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "PROPRIETARY",
+          "clone": "git clone https://github.com/maltego/maltego.git"
+        },
+        {
+          "title": "SpiderFoot",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Automated OSINT collection for domains emails and public infrastructure. Run it only on assets you own or are authorized to assess.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/smicallef/spiderfoot.git"
+        },
+        {
+          "title": "theHarvester",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Collects public emails subdomains and hostnames from search engines and public sources. Use only with authorization.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 2.0",
+          "clone": "git clone https://github.com/laramies/theHarvester.git"
+        },
+        {
+          "title": "Sherlock",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Finds matching public usernames across social platforms. Use it for your own handle or lawful research only.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/sherlock-project/sherlock.git"
+        },
+        {
+          "title": "Blackbird",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Searches usernames and emails across public platforms to build a lawful OSINT profile. Check platform terms before use.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/p1ngul1n0/blackbird.git"
+        },
+        {
+          "title": "Maigret",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Username reconnaissance across many public sites with report export. Use it only for your own identity or authorized checks.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/soxoj/maigret.git"
+        },
+        {
+          "title": "OSINT Framework",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Curated directory of public source research tools by category. Browse the site and follow only lawful public sources.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/OSINT-Framework/OSINT-Framework.git"
+        },
+        {
+          "title": "ExifTool",
+          "tag": "Perl",
+          "tagClass": "",
+          "desc": "Reads metadata from local images and documents to understand source and origin. Inspect files you own or are allowed to analyze.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 3.0",
+          "clone": "git clone https://github.com/exiftool/exiftool.git"
+        },
+        {
+          "title": "Recon-ng",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Modular web reconnaissance framework for authorized security research. Install modules and document scope before running.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 3.0",
+          "clone": "git clone https://github.com/lanmaster53/recon-ng.git"
+        },
+        {
+          "title": "Intelx Public Search",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Guidance on using public search indexes for lawful identity and breach awareness research. Review terms and avoid private data.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/IntelligenceX/SDK.git"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "label": "BUILD CATEGORY",
+      "items": [
+        {
+          "title": "React",
+          "tag": "JavaScript",
+          "tagClass": "",
+          "desc": "Library for building user interfaces from components. Scaffold an app with a bundler and add the react package.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/facebook/react.git"
+        },
+        {
+          "title": "Vue Core",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Progressive JavaScript framework for building web interfaces. Scaffold with Vite and install vue.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/vuejs/core.git"
+        },
+        {
+          "title": "Angular",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Platform for building mobile and desktop web applications. Install the Angular CLI and generate a project.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/angular/angular.git"
+        },
+        {
+          "title": "Svelte",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Compiler that turns declarative components into efficient JavaScript. Scaffold with Vite and add the svelte plugin.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/sveltejs/svelte.git"
+        },
+        {
+          "title": "Next.js",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "React framework for full stack web applications. Create an app with create next app and run the dev server.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/vercel/next.js.git"
+        },
+        {
+          "title": "Rust",
+          "tag": "Rust",
+          "tagClass": "rust",
+          "desc": "Systems programming language focused on safety and performance. Install with rustup and build with cargo.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/rust-lang/rust.git"
+        },
+        {
+          "title": "Go",
+          "tag": "Go",
+          "tagClass": "go",
+          "desc": "Programming language built for simple reliable and efficient software. Install the toolchain and run go build.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "BSD 3 Clause",
+          "clone": "git clone https://github.com/golang/go.git"
+        },
+        {
+          "title": "TypeScript",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Language that adds static types to JavaScript and compiles to clean JavaScript. Install via npm and run tsc.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/microsoft/TypeScript.git"
+        },
+        {
+          "title": "Vite",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Frontend build tool with instant server start and fast hot reload. Scaffold a project with npm create vite.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/vitejs/vite.git"
+        },
+        {
+          "title": "Bazel",
+          "tag": "Java",
+          "tagClass": "",
+          "desc": "Scalable multi language build system with caching and parallel execution. Install Bazel and add a WORKSPACE or MODULE file.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/bazelbuild/bazel.git"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "label": "TOP RESOURCES CATEGORY",
+      "items": [
+        {
+          "title": "Awesome",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Curated lists of resources across many topics. Browse the README and follow a list that matches your interest.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CC0 1.0",
+          "clone": "git clone https://github.com/sindresorhus/awesome.git"
+        },
+        {
+          "title": "Public APIs",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Community maintained list of free APIs across many categories. Browse the README to find an API and check its terms.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/public-apis/public-apis.git"
+        },
+        {
+          "title": "freeCodeCamp",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Open source codebase and free curriculum for programming and computer science. Clone the repo or use the public learning site.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "BSD 3 Clause",
+          "clone": "git clone https://github.com/freeCodeCamp/freeCodeCamp.git"
+        },
+        {
+          "title": "The Algorithms Python",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Educational implementations of algorithms in Python. Clone the repo and browse the directory for a topic.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/TheAlgorithms/Python.git"
+        },
+        {
+          "title": "OSSU Computer Science",
+          "tag": "Jupyter Notebook",
+          "tagClass": "",
+          "desc": "Free self taught computer science curriculum built from open courses. Fork the repo and work through the course list.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/ossu/computer-science.git"
+        },
+        {
+          "title": "GitHub Docs",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Open source source for the GitHub documentation site. Follow the contributing guide to propose edits.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CC BY 4.0",
+          "clone": "git clone https://github.com/github/docs.git"
+        },
+        {
+          "title": "Web Dev For Beginners",
+          "tag": "JavaScript",
+          "tagClass": "",
+          "desc": "Free twelve week web development curriculum with lessons and quizzes. Clone the repo or read the lessons online.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/microsoft/Web-Dev-For-Beginners.git"
+        },
+        {
+          "title": "Python Data Science Handbook",
+          "tag": "Jupyter Notebook",
+          "tagClass": "",
+          "desc": "Full text of the Python Data Science Handbook as Jupyter notebooks. Clone the repo or open the notebooks on Binder.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/jakevdp/PythonDataScienceHandbook.git"
+        },
+        {
+          "title": "Awesome Sysadmin",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Curated list of open source system administration tools and resources. Browse the HTML version or the README.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "OTHER",
+          "clone": "git clone https://github.com/awesome-foss/awesome-sysadmin.git"
+        },
+        {
+          "title": "gitignore",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Collection of useful gitignore templates for many languages and tools. Copy a template into your repository root.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CC0 1.0",
+          "clone": "git clone https://github.com/github/gitignore.git"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "label": "AUTOMATION AND AGENT TOOLS CATEGORY",
+      "items": [
+        {
+          "title": "n8n",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Workflow automation platform with AI nodes and scheduling. Self host with npm or Docker and connect a service.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "SUSTAINABLE USE",
+          "clone": "git clone https://github.com/n8n-io/n8n.git"
+        },
+        {
+          "title": "AutoHotkey",
+          "tag": "C++",
+          "tagClass": "",
+          "desc": "Windows automation scripting language for keyboard mouse and app tasks. Install AHK and run a script file.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "GPL 2.0",
+          "clone": "git clone https://github.com/AutoHotkey/AutoHotkey.git"
+        },
+        {
+          "title": "UiPath Community",
+          "tag": "Other",
+          "tagClass": "",
+          "desc": "Robotic process automation examples and community activities. Clone an example and open it in UiPath Studio.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/UiPath/Community-Portals.git"
+        },
+        {
+          "title": "Playwright",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Browser automation library for testing and scraping workflows. Install playwright and run a script.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/microsoft/playwright.git"
+        },
+        {
+          "title": "Selenium",
+          "tag": "Java",
+          "tagClass": "",
+          "desc": "Browser automation framework for web task flows. Add the selenium package and launch a driver.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/SeleniumHQ/selenium.git"
+        },
+        {
+          "title": "Puppeteer",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Node library for controlling Chrome and Chromium. Install puppeteer and open a page in a script.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/puppeteer/puppeteer.git"
+        },
+        {
+          "title": "Zapier Alternatives",
+          "tag": "Markdown",
+          "tagClass": "",
+          "desc": "Curated list of workflow automation tools and no code platforms. Browse the README and compare options.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/awesome-foss/awesome-sysadmin.git"
+        },
+        {
+          "title": "AutoClipper",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Tools and examples for clipping long recordings into short social clips. Clone and follow the README setup.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/harshithsajjan/AutoClipper.git"
+        },
+        {
+          "title": "YT Automation",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "YouTube workflow automation examples for uploads metadata and scheduling. Clone and configure credentials safely.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "UNVERIFIED",
+          "clone": "git clone https://github.com/sanjay-kv/YouTube-Automation.git"
+        },
+        {
+          "title": "Activepieces",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "No code automation platform with self hosting and integrations. Run with Docker and create a flow.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/activepieces/activepieces.git"
+        },
+        {
+          "title": "LangChain",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Framework for building applications and agents powered by language models. Install langchain with pip and configure a provider.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/langchain-ai/langchain.git"
+        },
+        {
+          "title": "LangGraph",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Low level orchestration framework for stateful and resilient agents. Install langgraph with pip and define a graph.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/langchain-ai/langgraph.git"
+        },
+        {
+          "title": "CrewAI",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Framework for orchestrating role playing autonomous AI agents. Install crewai with pip and define agents and tasks.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/crewAIInc/crewAI.git"
+        },
+        {
+          "title": "OpenAI Python",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Official Python library for the OpenAI API with typed clients. Install openai with pip and set an API key.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/openai/openai-python.git"
+        },
+        {
+          "title": "Transformers",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Model definition framework for state of the art text vision and audio models. Install transformers and load a model.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "Apache 2.0",
+          "clone": "git clone https://github.com/huggingface/transformers.git"
+        },
+        {
+          "title": "LlamaIndex",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Framework for connecting data sources to language models for retrieval and agents. Install llama index with pip.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/run-llama/llama_index.git"
+        },
+        {
+          "title": "MCP Servers",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Reference implementations of the Model Context Protocol with examples for filesystem and other tools. Clone and run a server.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "OTHER",
+          "clone": "git clone https://github.com/modelcontextprotocol/servers.git"
+        },
+        {
+          "title": "Semantic Kernel",
+          "tag": "C#",
+          "tagClass": "",
+          "desc": "SDK for integrating language models into apps with plugins and multi agent workflows. Add the package from NuGet or pip.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "MIT",
+          "clone": "git clone https://github.com/microsoft/semantic-kernel.git"
+        },
+        {
+          "title": "n8n",
+          "tag": "TypeScript",
+          "tagClass": "ts",
+          "desc": "Workflow automation platform with native AI agent capabilities. Self host with npm or Docker and connect an integration.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "SUSTAINABLE USE",
+          "clone": "git clone https://github.com/n8n-io/n8n.git"
+        },
+        {
+          "title": "LiteLLM",
+          "tag": "Python",
+          "tagClass": "python",
+          "desc": "Gateway that calls many LLM providers through an OpenAI compatible interface. Install litellm with pip and set a provider key.",
+          "stars": "POPULAR",
+          "forks": "POPULAR",
+          "license": "CUSTOM",
+          "clone": "git clone https://github.com/BerriAI/litellm.git"
+        }
+      ]
+    }
+  ]
+}

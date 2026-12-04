@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="matrix">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>user@0xashiQ:~$ (0xashiQ Developer OS v2.0 // Hacker Workstation)</title>
+  <link rel="stylesheet" href="styles.css?v=19.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Share+Tech+Mono&family=VT323&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="termix-page crt-overlay">
+  <div class="vignette"></div>
+
+  <!-- Ambient Matrix Digital Rain Canvas Background -->
+
+  <!-- Visitor Name Gate -->
+  <div id="hackerBootOverlay" class="hacker-boot-overlay">
+    <div class="hacker-boot-box">
+      <div class="boot-gate-title">ENTER YOUR NAME TO CONTINUE</div>
+      <form class="boot-name-form" id="visitorNameForm" autocomplete="off">
+        <input type="text" id="visitorName" class="boot-name-input" maxlength="30" placeholder="ENTER YOUR NAME" aria-label="Enter your name">
+        <button type="submit" class="boot-name-btn">ENTER</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAIN HACKER WORKSTATION SHELL (Modern Kali Terminator Multiplexer) -->
+  <div class="termix-terminal-shell">
+
+    <!-- Sleek OS Window Titlebar with Kali Linux Dots & Telemetry -->
+    <header class="termix-window-titlebar">
+      <div class="window-controls-cluster">
+        <a href="index.html" class="win-dot red" title="Exit to Community Management"></a>
+        <div class="win-dot yellow" title="Glitch CRT" onclick="playKeyClick()"></div>
+        <div class="win-dot green" title="Toggle Fullscreen" onclick="playSuccessChime()"></div>
+      </div>
+
+      <div class="window-title-breadcrumb">
+        <span class="host-badge">root@0xashiQ kali:~</span>
+        <span class="path-sep">/</span>
+        <span class="active-module-title" id="activeModuleTitle">termix cli session (zsh 5.9)</span>
+      </div>
+
+      <div class="window-telemetry-cluster">
+        <span class="tele-chip"><span class="dot-live green">●</span> TLS 1.3 AES GCM</span>
+        <span class="tele-chip"><span class="dot-live cyan">●</span> 12ms</span>
+        <a href="index.html" class="termix-portal-link" title="Return to Community Management &amp; Trading TV">
+ [ &lt;/management&gt; ]
+ </a>
+      </div>
+    </header>
+
+    <!-- Workstation Multiplexer Navigation Tabs (tmux / Terminator Style) -->
+    <nav class="termix-tab-nav" aria-label="Terminal Workspaces">
+      <button class="termix-nav-tab active" data-workspace="cli">
+        <span class="tab-glyph">❯</span> 01. TERMINAL
+ </button>
+      <button class="termix-nav-tab" data-workspace="repos">
+        <span class="tab-glyph">[+]</span> 02. REPOSITORIES &amp; DEV TOOLS
+ </button>
+      <button class="termix-nav-tab" data-workspace="ecosystem">
+        <span class="tab-glyph"></span> 03. ECOSYSTEM BUILDS
+ </button>
+    </nav>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 01: TERMINAL & NEOFETCH PROFILE                           -->
+    <!-- =================================================================== -->
+    <section class="termix-workspace-panel active" id="workspaceCli">
+      <div class="termix-cli-split-layout">
+
+        <!-- Left Column: Neofetch Specs & ASCII Art -->
+        <aside class="neofetch-column">
+          <!-- ASCII Banner -->
+          <div class="termix-ascii-banner">
+                        <div class="termix-ascii-name">▓▒ 0xashiQ ▒▓</div>
+            <div class="termix-os-tag">// 0xashiQ security architecture os v2.0</div>
+          </div>
+
+          <!-- Operator Identity Header Badge -->
+          <div class="neofetch-operator-badge">
+            <div class="operator-avatar-frame">
+              <img src="assets/avatar-twitter.jpg" alt="ashiQ" class="operator-avatar-img">
+              <div class="operator-scan-overlay"></div>
+            </div>
+            <div class="operator-badge-meta">
+              <div class="operator-title-line">
+                <span class="operator-callsign">0xashiQ</span>
+                <span class="operator-auth-tag">BUILDER ACCESS</span>
+              </div>
+              <div class="operator-handles-row">
+                <a href="https://x.com/0xashiQ_" target="_blank" rel="noopener noreferrer" class="op-handle-link">X @0xashiQ_</a>
+                <span class="op-dc-pill" title="Discord ID: 0xashiQ_77x">
+                  <img src="assets/avatar-discord.jpg" alt="Discord" class="op-dc-icon"> 0xashiQ_77x
+ </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Operator System Profile Card -->
+          <div class="neofetch-table-box">
+            <div class="spec-card-head">
+              <span class="spec-card-title">SYSTEM PROFILE</span>
+              <span class="spec-card-tag">LIVE // 0xashiQ</span>
+            </div>
+            <div class="spec-group">
+              <div class="spec-row"><span class="k">USER</span> <span class="v">0xashiQ (@0xashiQ_)</span></div>
+              <div class="spec-row"><span class="k">ROLE</span> <span class="v">Blockchain Developer / Builder and Community Lead</span></div>
+              <div class="spec-row"><span class="k">UPTIME</span> <span class="v" id="termixUptime">3h 12m</span></div>
+            </div>
+            <div class="spec-group">
+              <div class="spec-row"><span class="k">OS</span> <span class="v">Kali Linux and Windows 11</span></div>
+              <div class="spec-row"><span class="k">KERNEL</span> <span class="v">6.8.0 kali1 amd64</span></div>
+              <div class="spec-row"><span class="k">SHELL</span> <span class="v">zsh 5.9 (pure powerlevel10k)</span></div>
+              <div class="spec-row"><span class="k">EDITOR</span> <span class="v">nvim 0.9.5 (Lua Config)</span></div>
+              <div class="spec-row"><span class="k">MEMORY</span> <span class="v">32GB</span></div>
+            </div>
+            <div class="spec-status-row">
+              <span class="spec-status-dot"></span>
+              <span class="spec-status-label">SECURITY</span>
+              <span class="spec-status-value">ZK Proof Security (Zero Knowledge)</span>
+            </div>
+          </div>
+
+          <!-- Quick Action Buttons -->
+          <div class="neofetch-actions-row">
+            <a href="mailto:tobiweb377x@gmail.com" class="neo-act-btn">[+] EMAIL 0xashiQ</a>
+            <a href="https://t.me/ashIQ_BNF" target="_blank" rel="noopener noreferrer" class="neo-act-btn">[+] TG: @ashIQ_BNF</a>
+            <button class="neo-act-btn" onclick="runTermixCmd('/who is ashiq')">[+] WHO IS 0xashiQ</button>
+          </div>
+        </aside>
+
+        <!-- Right Column: Interactive CLI Terminal -->
+        <main class="terminal-column">
+          <div class="terminal-console-window">
+            <canvas id="termixRainCanvas" class="termix-rain-canvas"></canvas>
+
+            <div class="terminal-banner-welcome">
+              <span class="dim-text">0xashiQ Termix Shell [Version 2.0.4.92]</span><br>
+              <span class="dim-text">Type <span class="cmd-highlight">'/help'</span> or <span class="cmd-highlight">'/who is ashiq'</span> to explore or click any directive below.</span>
+            </div>
+
+            <!-- Terminal Input Prompt (pinned under the banner) -->
+            <div class="termix-input-line">
+              <span class="termix-prompt-symbol"><span class="termix-prompt-long">&gt; user@0xashiQ:~$</span><span class="termix-prompt-short">~$</span></span>
+              <span class="termix-echo-line"><span id="termixEchoBefore" class="termix-echo"></span><span class="termix-cursor-block"></span><span id="termixEchoAfter" class="termix-echo"></span><span id="termixPlaceholder" class="termix-placeholder">try  /help  /who is ashiq  /ecosystem  /repos  /skills  /clear</span></span>
+              <input type="text" id="terminalInput" class="termix-cli-input" autocomplete="off" spellcheck="false"
+                placeholder="try  /help  /who is ashiq  /ecosystem  /repos  /skills  /clear">
+            </div>
+
+            <div class="termix-scroll-area">
+              <!-- Terminal History Log -->
+              <div id="termixHistory" class="termix-history"></div>
+            </div>
+          </div>
+
+          <!-- Clickable Directive Pills Bar -->
+          <div class="terminal-directives-bar">
+            <span class="directives-label">DIRECTIVES:</span>
+            <button class="cmd-pill" onclick="runTermixCmd('/help')">/help</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/who is ashiq')">/who is ashiq</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/ecosystem')">/ecosystem</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/repos')">/repos</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/projects')">/projects</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/skills')">/skills</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/contact')">/contact</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/matrix')">/matrix</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/management')">/management</button>
+            <button class="cmd-pill" onclick="runTermixCmd('/clear')">/clear</button>
+          </div>
+        </main>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 02: REPOSITORIES & DEV TOOLS                              -->
+    <!-- =================================================================== -->
+    <section class="termix-workspace-panel hidden" id="workspaceRepos">
+      <div class="repos-sticky-head">
+      <div class="repos-toolbar">
+        <div class="repos-toolbar-title">REPOSITORIES &amp; DEV TOOLS // LIVE FEED</div>
+        <button class="repos-admin-toggle" id="reposAdminToggle" type="button">[+] ADMIN</button>
+      </div>
+
+      <div class="repos-jump-nav" id="reposJumpNav"></div>
+      </div>
+
+      <div class="repos-admin-panel hidden" id="reposAdminPanel">
+        <div class="repos-admin-row" id="reposAdminTokenRow">
+          <label>ADMIN TOKEN</label>
+          <input type="password" id="reposAdminToken" placeholder="ENTER ADMIN TOKEN" autocomplete="off">
+          <button type="button" id="reposAdminLoad">LOAD</button>
+        </div>
+        <div class="repos-admin-status" id="reposAdminStatus">ENTER TOKEN TO UNLOCK EDITING</div>
+        <button type="button" class="repos-advanced-toggle hidden" id="reposAdvancedToggle">[+] ADVANCED EDIT</button>
+        <div class="repos-quick-add hidden" id="reposQuickAdd">
+          <div class="repos-quick-title">QUICK ADD REPO // SELECT CATEGORY AND PUBLISH</div>
+          <div class="repos-quick-grid">
+            <label class="repos-edit-field"><span>REPO LINK</span>
+              <input type="text" id="quickRepoLink" placeholder="https://github.com/owner/repo" autocomplete="off">
+            </label>
+            <label class="repos-edit-field"><span>CATEGORY</span>
+              <select id="quickRepoCategory"></select>
+            </label>
+            <label class="repos-edit-field"><span>TITLE</span>
+              <input type="text" id="quickRepoTitle" placeholder="0xashiQ / repo name" autocomplete="off">
+            </label>
+          </div>
+          <button type="button" class="repos-more-toggle" id="quickRepoMore">[+] MORE INFO</button>
+          <div class="repos-quick-more hidden" id="reposQuickMore">
+            <div class="repos-quick-grid">
+              <label class="repos-edit-field"><span>STACK TAG</span>
+                <input type="text" id="quickRepoTag" placeholder="TypeScript / SIWE" autocomplete="off">
+              </label>
+              <label class="repos-edit-field"><span>STACK CLASS</span>
+                <select id="quickRepoClass">
+                  <option value="">GENERIC</option>
+                  <option value="go">GO</option>
+                  <option value="rust">RUST</option>
+                  <option value="python">PYTHON</option>
+                  <option value="ts">TYPESCRIPT</option>
+                </select>
+              </label>
+              <label class="repos-edit-field"><span>STARS</span>
+                <input type="text" id="quickRepoStars" placeholder="0 STARS" autocomplete="off">
+              </label>
+              <label class="repos-edit-field"><span>FORKS</span>
+                <input type="text" id="quickRepoForks" placeholder="0 FORKS" autocomplete="off">
+              </label>
+              <label class="repos-edit-field"><span>LICENSE</span>
+                <input type="text" id="quickRepoLicense" placeholder="MIT License" autocomplete="off">
+              </label>
+              <label class="repos-edit-field repos-quick-wide"><span>DESCRIPTION</span>
+                <input type="text" id="quickRepoDesc" placeholder="WHAT THIS REPO DOES" autocomplete="off">
+              </label>
+            </div>
+          </div>
+          <button type="button" id="quickRepoPublish">ADD AND PUBLISH</button>
+        </div>
+        <div class="repos-admin-editor hidden" id="reposAdminEditor">
+          <div id="reposAdminCategories"></div>
+          <div class="repos-admin-actions">
+            <button type="button" id="reposAdminAddCategory">ADD CATEGORY</button>
+            <button type="button" id="reposAdminSave">SAVE ALL CHANGES</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="repos-categories" id="reposCategories"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 03: ECOSYSTEM BUILDS & PRODUCTION ARCHITECTURES           -->
+    <!-- =================================================================== -->
+    <section class="termix-workspace-panel hidden" id="workspaceEcosystem">
+      <div class="ecosystem-view-container">
+        <div class="ecosystem-empty">NO BUILDS PUBLISHED YET</div>
+      </div>
+    </section>
+
+    <!-- Bottom Full AI Chat Box -->
+    <footer class="termix-footer-bar ai-chat-panel" id="aiChatPanel">
+      <div class="ai-chat-resize" id="aiChatResize" title="Drag to resize AI chat">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="ai-chat-head">
+        <span class="ai-chat-title">ASK AI</span>
+      </div>
+      <div class="ai-chat-log" id="aiChatLog"></div>
+      <form class="dev-ai-chat-box" id="aiChatForm" autocomplete="off">
+        <input type="text" id="aiChatInput" class="dev-ai-input" maxlength="300" placeholder="ASK ANYTHING ABOUT 0xashiQ" aria-label="Ask AI">
+        <button type="submit" id="aiChatSend" class="dev-ai-send">ASK</button>
+      </form>
+    </footer>
+
+  </div>
+
+  <!-- Fullscreen Matrix Digital Rain Overlay -->
+  <canvas id="matrixCanvas" class="matrix-canvas hidden"></canvas>
+
+  <script src="script.js?v=18.7"></script>
+</body>
+
+</html>

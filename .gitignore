@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.*
+!.env.example
+contact_inbox.jsonl
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+--full-page
+.DS_Store
+Thumbs.db
+.agents/
+AGENTS.md
+skills-lock.json
