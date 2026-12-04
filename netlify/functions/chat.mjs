@@ -5,7 +5,7 @@ import { loadCatalog } from '../shared/content-store.mjs';
 
 export const config = { path: '/api/chat' };
 
-export default async function chat(request) {
+export default async function chat(request, env = globalThis.process?.env ?? {}) {
   if (request.method !== 'POST') {
     return jsonResponse({ error: 'Method not allowed.' }, 405, { Allow: 'POST' });
   }
@@ -22,7 +22,7 @@ export default async function chat(request) {
   if (!message) return jsonResponse({ error: 'Empty message.' }, 400);
   if (message.length > 1000) return jsonResponse({ error: 'Message is too long.' }, 400);
 
-  const apiKey = process.env.GROQ_API_KEY;
+  const apiKey = env.GROQ_API_KEY;
   if (!apiKey) return jsonResponse({ error: 'AI chat is not configured.' }, 503);
 
   const catalog = await loadCatalog({ fallbackOnError: true });
@@ -45,7 +45,7 @@ export default async function chat(request) {
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
-        model: process.env.GROQ_MODEL || 'qwen/qwen3.8-27b',
+        model: env.GROQ_MODEL || 'qwen/qwen3.8-27b',
         messages: [{ role: 'system', content: systemPrompt }, { role: 'user', content: message }],
         temperature: 0.4,
         max_tokens: 300,

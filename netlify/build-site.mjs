@@ -47,4 +47,16 @@ async function copyAssets(sourceDir, targetDir) {
 
 const assetsDir = path.join(projectRoot, 'assets');
 await copyAssets(assetsDir, path.join(outputRoot, 'assets'));
+
+const routesConfig = { version: 1, include: ['/api/*'], exclude: [] };
+await writeFile(path.join(outputRoot, '_routes.json'), `${JSON.stringify(routesConfig, null, 2)}\n`, 'utf8');
+await writeFile(path.join(outputRoot, '_headers'), [
+  '/*',
+  '  X-Content-Type-Options: nosniff',
+  '  X-Frame-Options: DENY',
+  '  Referrer-Policy: strict-origin-when-cross-origin',
+  '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
+  '',
+].join('\n'), 'utf8');
+
 console.log(`Prepared ${publicFiles.length} pages/scripts and public assets in dist/`);

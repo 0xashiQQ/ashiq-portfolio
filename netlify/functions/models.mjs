@@ -2,11 +2,11 @@ import { jsonResponse } from '../shared/http.mjs';
 
 export const config = { path: '/api/models' };
 
-export default async function models(request) {
+export default async function models(request, env = globalThis.process?.env ?? {}) {
   if (request.method !== 'GET') {
     return jsonResponse({ error: 'Method not allowed.' }, 405, { Allow: 'GET' });
   }
-  const apiKey = process.env.GROQ_API_KEY;
+  const apiKey = env.GROQ_API_KEY;
   if (!apiKey) return jsonResponse({ error: 'AI chat is not configured.' }, 503);
 
   try {
