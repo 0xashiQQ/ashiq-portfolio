@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width="device-width, initial-scale=1.0">
+  <title>Design Exploration // Bio & Skills Styles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #030712;
+      --card-bg: rgba(8, 14, 26, 0.85);
+      --border: rgba(56, 189, 248, 0.25);
+      --primary: #38bdf8;
+      --accent: #22c55e;
+      --text-main: #f1f5f9;
+      --text-dim: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Space Grotesk', sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 { font-family: 'Rajdhani', sans-serif; font-size: 1.8rem; letter-spacing: 0.05em; color: var(--primary); margin-bottom: 8px; }
+    p.sub { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 28px; text-align: center; }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    }
+    .card-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .card-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* STYLE A: CYBER TERMINAL MATRIX */
+    .style-a-box {
+      background: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-radius: 5px;
+      padding: 14px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .style-a-box .row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .style-a-box .key { color: var(--accent); font-weight: 700; }
+    .style-a-box .val { color: #e2e8f0; }
+    .style-a-box .bar { flex: 1; height: 1px; background: rgba(34, 197, 94, 0.2); }
+
+    /* STYLE B: TACTICAL BADGE / HUD CAPSULES */
+    .style-b-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .style-b-box .pill {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-left: 3px solid var(--primary);
+      padding: 9px 12px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+    .style-b-box .pill-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      color: var(--primary);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 2px 6px;
+      border-radius: 3px;
+    }
+
+    /* STYLE C: DUAL-COLUMN SPEC / DATA MATRIX */
+    .style-c-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .style-c-box .cell {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 5px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .style-c-box .label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.62rem;
+      color: var(--primary);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .style-c-box .title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .desc { font-size: 0.82rem; color: var(--text-dim); line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <h1>CHOOSE YOUR PREFERRED LAYOUT STYLE</h1>
+  <p class="sub">Here are 3 distinct high-end cyber presentations for your bio, skills, and sidebar width</p>
+
+  <div class="grid">
+    <!-- Option A -->
+    <div class="card">
+      <div class="card-tag">OPTION A // TACTICAL CLI MATRIX</div>
+      <div class="card-title">Terminal Telemetry Grid</div>
+      <div class="desc">Uses command-line styled rows with live bracket keys (<code>[SYS]</code>, <code>[EVM]</code>) and aligned data meters.</div>
+      <div class="style-a-box">
+        <div class="row"><span class="key">[EVM]</span> <span class="val">Smart Contract & Multi-Chain Deploy</span><span class="bar"></span></div>
+        <div class="row"><span class="key">[NET]</span> <span class="val">Blockchain Architecture & Consensus</span><span class="bar"></span></div>
+        <div class="row"><span class="key">[SEC]</span> <span class="val">Custom Bots & 24/7 Server Defense</span><span class="bar"></span></div>
+        <div class="row"><span class="key">[OPS]</span> <span class="val">Social Media Strategy & Community Scale</span><span class="bar"></span></div>
+      </div>
+    </div>
+
+    <!-- Option B -->
+    <div class="card">
+      <div class="card-tag">OPTION B // AEROSPACE HUD SLATE</div>
+      <div class="card-title">Modular Tactical Capsules</div>
+      <div class="desc">Polished individual module cards with glowing left border accents and badge tags.</div>
+      <div class="style-b-box">
+        <div class="pill">
+          <span>Smart Contract & Multi-Chain Deploy</span>
+          <span class="pill-tag">CORE // L1-L2</span>
+        </div>
+        <div class="pill">
+          <span>Consensus Testing & Security Audit</span>
+          <span class="pill-tag">PROTOCOL</span>
+        </div>
+        <div class="pill">
+          <span>Custom Bots & Dedicated Defense</span>
+          <span class="pill-tag">AUTOMATION</span>
+        </div>
+        <div class="pill">
+          <span>Cross-Project Social & Community</span>
+          <span class="pill-tag">GROWTH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Option C -->
+    <div class="card">
+      <div class="card-tag">OPTION C // CYBER SPEC BLOCKS</div>
+      <div class="card-title">2x2 High-Density Spec Cells</div>
+      <div class="desc">Organizes your expertise into a compact, perfectly aligned 2x2 grid that eliminates vertical stretching.</div>
+      <div class="style-c-box">
+        <div class="cell">
+          <span class="label">01 // CONTRACTS</span>
+          <span class="title">Smart Contract & Token Deploy</span>
+        </div>
+        <div class="cell">
+          <span class="label">02 // PROTOCOL</span>
+          <span class="title">Blockchain & Consensus Testing</span>
+        </div>
+        <div class="cell">
+          <span class="label">03 // DEFENSE</span>
+          <span class="title">24/7 Custom Bots & Security</span>
+        </div>
+        <div class="cell">
+          <span class="label">04 // SOCIAL</span>
+          <span class="title">Cross-Project Growth & Scale</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

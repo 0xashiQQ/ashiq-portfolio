@@ -4729,30 +4729,133 @@ html {
   }
 }
 
+@media (max-width: 768px) {
+  /* Mobile-first chassis & enclosure: stack left panel above right tube */
+  .hardware-chassis {
+    padding: 6px;
+    gap: 4px;
+  }
+  .dual-screen-enclosure {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .crt-panel-left {
+    order: 2;
+    width: 100%;
+    max-width: 100%;
+  }
+  .crt-tube-right {
+    order: 1;
+    width: 100%;
+    min-height: 180px;
+  }
+  .sidebar-resizer-handle {
+    display: none;
+  }
+  .hardware-chassis {
+    padding: 8px 6px;
+  }
+}
+
+/* Services tier grid: single column below 900px */
+@media (max-width: 900px) {
+  .services-tier-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Community cards: single column below 640px */
+@media (max-width: 640px) {
+  .matrix-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 6px;
+  }
+  .hud-concept-card {
+    padding: 8px;
+    min-height: 140px;
+  }
+  .hud-concept-card h4 {
+    font-size: 0.72rem;
+  }
+  .hud-concept-card p {
+    font-size: 0.64rem;
+    line-height: 1.3;
+  }
+}
+
+/* Core expertise dot symbol (replace emoji/bullets with •) */
+.left-skills-points li::before {
+  content: '•';
+  color: var(--primary);
+  font-size: 0.7rem;
+  margin-right: 4px;
+  display: inline-block;
+  width: 1ch;
+}
+
+/* Enhanced concept card hover */
+.hud-concept-card {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.hud-concept-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 8px 24px rgba(34, 197, 94, 0.2);
+  transform: translateY(-3px);
+}
+
+/* Card tag wrapping */
+.card-top-row .c-tag {
+  white-space: normal;
+  word-break: break-word;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Mobile overlay cards - full width, reduced height */
+@media (max-width: 640px) {
+  .matrix-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 6px;
+  }
+  .hud-concept-card {
+    padding: 8px;
+    min-height: 140px;
+  }
+  .hud-concept-card h4 {
+    font-size: 0.72rem;
+  }
+  .hud-concept-card p {
+    font-size: 0.64rem;
+    line-height: 1.3;
+  }
+}
+
+/* Dual-screen enclosure at sub-1024px: stack columns vertically */
 @media (max-width: 1024px) {
   .dual-screen-enclosure {
-    grid-template-columns: minmax(240px, 280px) 8px minmax(0, 1fr);
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
-
-  .hardware-control-deck {
+  .hardware-chassis {
     flex-direction: column;
-    gap: 10px;
+    gap: 6px;
   }
-
+  .crt-panel-left {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .crt-tube-right {
+    min-height: 200px;
+  }
   .deck-push-buttons {
     flex-wrap: wrap;
     justify-content: center;
   }
-
   .deck-rotary-controls {
     flex-wrap: wrap;
     justify-content: center;
   }
-
-  .termix-specs-grid { grid-template-columns: 1fr; }
-  .termix-about-grid { grid-template-columns: 1fr; }
-  .termix-ascii-banner pre { font-size: 0.45rem; }
-  .termix-footer-bar { flex-direction: column; gap: 6px; text-align: center; }
 }
 
 /* ==========================================================================
