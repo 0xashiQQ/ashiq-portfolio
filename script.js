@@ -1876,7 +1876,7 @@ Email    : tobiweb377x@gmail.com
         renderPublicRepos();
       }
     } catch (err) {
-      if (!lastFeed) reposCategories.innerHTML = '<div class="repos-empty">REPO FEED OFFLINE</div>';
+      if (!lastFeed && reposCategories) reposCategories.innerHTML = '<div class="repos-empty">REPO FEED OFFLINE</div>';
     }
   }
 
